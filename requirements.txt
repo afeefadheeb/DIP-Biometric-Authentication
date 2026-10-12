@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+numpy
+Pillow
+scikit-image
+scikit-learn
+matplotlib
+pandas
+pytest
+# Add optional database or landmark libraries only if needed and documented.

@@ -1,0 +1,1 @@
+Do not commit real participant images or biometric templates. Keep sensitive data local, restrict access, obtain consent, and document retention/deletion. Prefer synthetic or approved sample data in public repositories.

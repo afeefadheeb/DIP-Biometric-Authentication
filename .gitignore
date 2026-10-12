@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated outputs
+outputs/
+logs/
+*.log
+
+# Sensitive data — do not commit real palm images or biometric templates
+data/raw/*
+data/participants/*
+data/templates/*
+!data/raw/.gitkeep
+!data/participants/.gitkeep
+!data/templates/.gitkeep

@@ -1,0 +1,101 @@
+actual_id,claimed_id,genuine,image,reason,duration_ms,lines,lbp,fusion
+P001_L,P001_L,True,adheebL.jpeg,,73.3,0.9757335186004639,0.9257870316505432,0.9507602751255035
+P001_L,P001_R,False,adheebL.jpeg,,73.3,0.9707256555557251,0.9099040627479553,0.9403148591518402
+P001_L,P002_L,False,adheebL.jpeg,,73.3,0.955146849155426,0.9106215238571167,0.9328841865062714
+P001_L,P002_R,False,adheebL.jpeg,,73.3,0.9400877952575684,0.9107690453529358,0.9254284203052521
+P001_L,P003_L,False,adheebL.jpeg,,73.3,0.9651376008987427,0.9014654159545898,0.9333015084266663
+P001_L,P004_R,False,adheebL.jpeg,,73.3,0.9481568336486816,0.8809589743614197,0.9145579040050507
+P001_L,P005_L,False,adheebL.jpeg,,73.3,0.9569751024246216,0.8605883121490479,0.9087817072868347
+P001_L,P005_R,False,adheebL.jpeg,,73.3,0.9577139616012573,0.9171953201293945,0.9374546408653259
+P001_L,P006_L,False,adheebL.jpeg,,73.3,0.9418580532073975,0.8820291757583618,0.9119436144828796
+P001_L,P006_R,False,adheebL.jpeg,,73.3,0.9515868425369263,0.8826514482498169,0.9171191453933716
+P001_R,P001_L,False,adheebR.jpeg,,62.92,0.9566078782081604,0.8921651840209961,0.9243865311145782
+P001_R,P001_R,True,adheebR.jpeg,,62.92,0.9623243808746338,0.8970662355422974,0.9296953082084656
+P001_R,P002_L,False,adheebR.jpeg,,62.92,0.9413688778877258,0.8900068998336792,0.9156878888607025
+P001_R,P002_R,False,adheebR.jpeg,,62.92,0.940315842628479,0.8981375694274902,0.9192267060279846
+P001_R,P003_L,False,adheebR.jpeg,,62.92,0.9532221555709839,0.898490309715271,0.9258562326431274
+P001_R,P004_R,False,adheebR.jpeg,,62.92,0.9431596994400024,0.882541298866272,0.9128504991531372
+P001_R,P005_L,False,adheebR.jpeg,,62.92,0.9486487507820129,0.8557345867156982,0.9021916687488556
+P001_R,P005_R,False,adheebR.jpeg,,62.92,0.960141658782959,0.9071359634399414,0.9336388111114502
+P001_R,P006_L,False,adheebR.jpeg,,62.92,0.9310460090637207,0.8530240058898926,0.8920350074768066
+P001_R,P006_R,False,adheebR.jpeg,,62.92,0.936508059501648,0.8615835905075073,0.8990458250045776
+P002_L,P001_L,False,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_L,P001_R,False,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_L,P002_L,True,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_L,P002_R,False,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_L,P003_L,False,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_L,P004_R,False,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_L,P005_L,False,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_L,P005_R,False,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_L,P006_L,False,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_L,P006_R,False,aftheerL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",284.2,,,
+P002_R,P001_L,False,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P002_R,P001_R,False,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P002_R,P002_L,False,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P002_R,P002_R,True,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P002_R,P003_L,False,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P002_R,P004_R,False,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P002_R,P005_L,False,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P002_R,P005_R,False,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P002_R,P006_L,False,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P002_R,P006_R,False,aftheerRight.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",69.49,,,
+P003_L,P001_L,False,akmalL.jpeg,,64.41,0.9304964542388916,0.8874337673187256,0.9089651107788086
+P003_L,P001_R,False,akmalL.jpeg,,64.41,0.9282058477401733,0.873081386089325,0.9006436169147491
+P003_L,P002_L,False,akmalL.jpeg,,64.41,0.933035671710968,0.8841441869735718,0.9085899293422699
+P003_L,P002_R,False,akmalL.jpeg,,64.41,0.9335758090019226,0.8891141414642334,0.911344975233078
+P003_L,P003_L,True,akmalL.jpeg,,64.41,0.9319206476211548,0.9008772373199463,0.9163989424705505
+P003_L,P004_R,False,akmalL.jpeg,,64.41,0.905387282371521,0.8728996515274048,0.8891434669494629
+P003_L,P005_L,False,akmalL.jpeg,,64.41,0.9192221760749817,0.8337905406951904,0.8765063583850861
+P003_L,P005_R,False,akmalL.jpeg,,64.41,0.9213860034942627,0.8876389265060425,0.9045124650001526
+P003_L,P006_L,False,akmalL.jpeg,,64.41,0.9495903849601746,0.8766536712646484,0.9131220281124115
+P003_L,P006_R,False,akmalL.jpeg,,64.41,0.9129976034164429,0.858491063117981,0.8857443332672119
+P004_R,P001_L,False,rifkyR.jpeg,,63.14,0.9439618587493896,0.9160906076431274,0.9300262331962585
+P004_R,P001_R,False,rifkyR.jpeg,,63.14,0.949113130569458,0.9019243717193604,0.9255187511444092
+P004_R,P002_L,False,rifkyR.jpeg,,63.14,0.9371013641357422,0.9284237623214722,0.9327625632286072
+P004_R,P002_R,False,rifkyR.jpeg,,63.14,0.9294114112854004,0.9179443717002869,0.9236778914928436
+P004_R,P003_L,False,rifkyR.jpeg,,63.14,0.9389028549194336,0.9250118732452393,0.9319573640823364
+P004_R,P004_R,True,rifkyR.jpeg,,63.14,0.9850931763648987,0.9637020230293274,0.974397599697113
+P004_R,P005_L,False,rifkyR.jpeg,,63.14,0.9403163194656372,0.891775369644165,0.9160458445549011
+P004_R,P005_R,False,rifkyR.jpeg,,63.14,0.9521951675415039,0.9269084930419922,0.939551830291748
+P004_R,P006_L,False,rifkyR.jpeg,,63.14,0.9209063053131104,0.9003368616104126,0.9106215834617615
+P004_R,P006_R,False,rifkyR.jpeg,,63.14,0.9431477785110474,0.890968918800354,0.9170583486557007
+P005_L,P001_L,False,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_L,P001_R,False,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_L,P002_L,False,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_L,P002_R,False,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_L,P003_L,False,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_L,P004_R,False,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_L,P005_L,True,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_L,P005_R,False,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_L,P006_L,False,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_L,P006_R,False,RikazL.jpeg,"Show exactly one open palm, with the full wrist and fingertips visible.",54.04,,,
+P005_R,P001_L,False,rikazR.jpeg,,64.14,0.9162546396255493,0.8974276781082153,0.9068411588668823
+P005_R,P001_R,False,rikazR.jpeg,,64.14,0.9085890054702759,0.8803985118865967,0.8944937586784363
+P005_R,P002_L,False,rikazR.jpeg,,64.14,0.9186829328536987,0.9013181924819946,0.9100005626678467
+P005_R,P002_R,False,rikazR.jpeg,,64.14,0.937049388885498,0.9069974422454834,0.9220234155654907
+P005_R,P003_L,False,rikazR.jpeg,,64.14,0.9187344312667847,0.9028350114822388,0.9107847213745117
+P005_R,P004_R,False,rikazR.jpeg,,64.14,0.9099588990211487,0.8949114084243774,0.9024351537227631
+P005_R,P005_L,False,rikazR.jpeg,,64.14,0.9137654304504395,0.8436232805252075,0.8786943554878235
+P005_R,P005_R,True,rikazR.jpeg,,64.14,0.9339190721511841,0.9146993160247803,0.9243091940879822
+P005_R,P006_L,False,rikazR.jpeg,,64.14,0.9168063402175903,0.8881444931030273,0.9024754166603088
+P005_R,P006_R,False,rikazR.jpeg,,64.14,0.911464512348175,0.8644757270812988,0.8879701197147369
+P006_L,P001_L,False,saifL.jpeg,,64.55,0.9558770656585693,0.8839004635810852,0.9198887646198273
+P006_L,P001_R,False,saifL.jpeg,,64.55,0.959976315498352,0.8682193160057068,0.9140978157520294
+P006_L,P002_L,False,saifL.jpeg,,64.55,0.9529768824577332,0.8993067741394043,0.9261418282985687
+P006_L,P002_R,False,saifL.jpeg,,64.55,0.9340803623199463,0.8897568583488464,0.9119186103343964
+P006_L,P003_L,False,saifL.jpeg,,64.55,0.9415895938873291,0.8869597911834717,0.9142746925354004
+P006_L,P004_R,False,saifL.jpeg,,64.55,0.9263902306556702,0.8768181800842285,0.9016042053699493
+P006_L,P005_L,False,saifL.jpeg,,64.55,0.95484459400177,0.8556948900222778,0.9052697420120239
+P006_L,P005_R,False,saifL.jpeg,,64.55,0.9431792497634888,0.8939326405525208,0.9185559451580048
+P006_L,P006_L,True,saifL.jpeg,,64.55,0.9369978308677673,0.8711261749267578,0.9040620028972626
+P006_L,P006_R,False,saifL.jpeg,,64.55,0.9271702766418457,0.8582980036735535,0.8927341401576996
+P006_R,P001_L,False,saifR.jpeg,,59.98,0.9406443238258362,0.8982465267181396,0.9194454252719879
+P006_R,P001_R,False,saifR.jpeg,,59.98,0.9405824542045593,0.8889583945274353,0.9147704243659973
+P006_R,P002_L,False,saifR.jpeg,,59.98,0.9247357845306396,0.9016962647438049,0.9132160246372223
+P006_R,P002_R,False,saifR.jpeg,,59.98,0.9373621940612793,0.9082655906677246,0.922813892364502
+P006_R,P003_L,False,saifR.jpeg,,59.98,0.9303736090660095,0.8975699543952942,0.9139717817306519
+P006_R,P004_R,False,saifR.jpeg,,59.98,0.9274708032608032,0.8805936574935913,0.9040322303771973
+P006_R,P005_L,False,saifR.jpeg,,59.98,0.9285112023353577,0.855072557926178,0.8917918801307678
+P006_R,P005_R,False,saifR.jpeg,,59.98,0.9391486644744873,0.9164351224899292,0.9277918934822083
+P006_R,P006_L,False,saifR.jpeg,,59.98,0.9559975862503052,0.8817136883735657,0.9188556373119354
+P006_R,P006_R,True,saifR.jpeg,,59.98,0.9183589220046997,0.8633566498756409,0.8908577859401703

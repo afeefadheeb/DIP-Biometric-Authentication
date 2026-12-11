@@ -1,0 +1,12 @@
+{
+  "roi_size": 192,
+  "max_image_side": 1600,
+  "min_roi_side": 75,
+  "min_blur_variance": 25.0,
+  "min_exposure": 35.0,
+  "max_exposure": 225.0,
+  "max_clipped_fraction": 0.35,
+  "line_weight": 0.5,
+  "default_threshold": 0.944,
+  "retention_days": 30
+}

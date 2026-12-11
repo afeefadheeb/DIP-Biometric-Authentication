@@ -1,10 +1,8 @@
-streamlit
-opencv-python
-numpy
-Pillow
-scikit-image
-scikit-learn
-matplotlib
-pandas
-pytest
-# Add optional database or landmark libraries only if needed and documented.
+numpy==1.26.4
+pyarrow<17
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+streamlit==1.50.0
+cryptography==46.0.3
+Pillow==11.3.0
+matplotlib==3.10.7

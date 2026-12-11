@@ -1,0 +1,74 @@
+{
+  "evaluation_type": "Preliminary pilot; not independently calibrated",
+  "participants": 6,
+  "hand_templates": 10,
+  "fresh_evaluation_images": 10,
+  "threshold": 0.85,
+  "methods": {
+    "lines": {
+      "threshold": 0.85,
+      "genuine_trials": 7,
+      "impostor_trials": 63,
+      "invalid_genuine": 3,
+      "invalid_impostor": 27,
+      "FAR": 1.0,
+      "FRR": 0.0,
+      "accuracy": 0.1,
+      "balanced_accuracy": 0.5,
+      "failure_to_acquire": 0.3,
+      "end_to_end_genuine_reject_rate": 0.3,
+      "mean_latency_ms": 86.01699999999997,
+      "confusion_matrix": {
+        "true_accept": 7,
+        "false_reject": 0,
+        "false_accept": 63,
+        "true_reject": 0
+      }
+    },
+    "lbp": {
+      "threshold": 0.85,
+      "genuine_trials": 7,
+      "impostor_trials": 63,
+      "invalid_genuine": 3,
+      "invalid_impostor": 27,
+      "FAR": 0.9682539682539683,
+      "FRR": 0.0,
+      "accuracy": 0.12857142857142856,
+      "balanced_accuracy": 0.5158730158730158,
+      "failure_to_acquire": 0.3,
+      "end_to_end_genuine_reject_rate": 0.3,
+      "mean_latency_ms": 86.01699999999997,
+      "confusion_matrix": {
+        "true_accept": 7,
+        "false_reject": 0,
+        "false_accept": 61,
+        "true_reject": 2
+      }
+    },
+    "fusion": {
+      "threshold": 0.85,
+      "genuine_trials": 7,
+      "impostor_trials": 63,
+      "invalid_genuine": 3,
+      "invalid_impostor": 27,
+      "FAR": 1.0,
+      "FRR": 0.0,
+      "accuracy": 0.1,
+      "balanced_accuracy": 0.5,
+      "failure_to_acquire": 0.3,
+      "end_to_end_genuine_reject_rate": 0.3,
+      "mean_latency_ms": 86.01699999999997,
+      "confusion_matrix": {
+        "true_accept": 7,
+        "false_reject": 0,
+        "false_accept": 63,
+        "true_reject": 0
+      }
+    }
+  },
+  "limitations": [
+    "One fresh evaluation image per enrolled hand.",
+    "Threshold 0.85 is exploratory, not validation-calibrated.",
+    "Results are preliminary and are not a formal accuracy claim."
+  ]
+}

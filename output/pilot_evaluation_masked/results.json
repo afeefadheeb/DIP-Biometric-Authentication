@@ -1,0 +1,76 @@
+{
+  "evaluation_type": "Two-image preliminary baseline; threshold not independently calibrated",
+  "participants": 6,
+  "hand_templates": 10,
+  "fresh_evaluation_images": 20,
+  "comparisons": 200,
+  "failed_images": [],
+  "threshold": 0.85,
+  "methods": {
+    "lines": {
+      "threshold": 0.85,
+      "genuine_trials": 20,
+      "impostor_trials": 180,
+      "invalid_genuine": 0,
+      "invalid_impostor": 0,
+      "FAR": 1.0,
+      "FRR": 0.0,
+      "accuracy": 0.1,
+      "balanced_accuracy": 0.5,
+      "failure_to_acquire": 0.0,
+      "end_to_end_genuine_reject_rate": 0.0,
+      "mean_latency_ms": 46.119,
+      "confusion_matrix": {
+        "true_accept": 20,
+        "false_reject": 0,
+        "false_accept": 180,
+        "true_reject": 0
+      }
+    },
+    "lbp": {
+      "threshold": 0.85,
+      "genuine_trials": 20,
+      "impostor_trials": 180,
+      "invalid_genuine": 0,
+      "invalid_impostor": 0,
+      "FAR": 0.9611111111111111,
+      "FRR": 0.0,
+      "accuracy": 0.135,
+      "balanced_accuracy": 0.5194444444444445,
+      "failure_to_acquire": 0.0,
+      "end_to_end_genuine_reject_rate": 0.0,
+      "mean_latency_ms": 46.119,
+      "confusion_matrix": {
+        "true_accept": 20,
+        "false_reject": 0,
+        "false_accept": 173,
+        "true_reject": 7
+      }
+    },
+    "fusion": {
+      "threshold": 0.85,
+      "genuine_trials": 20,
+      "impostor_trials": 180,
+      "invalid_genuine": 0,
+      "invalid_impostor": 0,
+      "FAR": 1.0,
+      "FRR": 0.0,
+      "accuracy": 0.1,
+      "balanced_accuracy": 0.5,
+      "failure_to_acquire": 0.0,
+      "end_to_end_genuine_reject_rate": 0.0,
+      "mean_latency_ms": 46.119,
+      "confusion_matrix": {
+        "true_accept": 20,
+        "false_reject": 0,
+        "false_accept": 180,
+        "true_reject": 0
+      }
+    }
+  },
+  "limitations": [
+    "Two evaluation captures per enrolled hand.",
+    "Threshold 0.85 is exploratory, not validation-calibrated.",
+    "This is a development baseline, not an independent final test."
+  ]
+}

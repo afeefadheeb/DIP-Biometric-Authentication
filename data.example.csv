@@ -1,0 +1,13 @@
+user_id,hand,split,path,consent,mirrored
+P001,Right,enroll,P001/enroll_01.jpg,yes,false
+P001,Right,enroll,P001/enroll_02.jpg,yes,false
+P001,Right,enroll,P001/enroll_03.jpg,yes,false
+P001,Right,validation,P001/validation_01.jpg,yes,false
+P001,Right,test,P001/test_01.jpg,yes,false
+P001,Right,test,P001/test_02.jpg,yes,false
+P002,Right,enroll,P002/enroll_01.jpg,yes,false
+P002,Right,enroll,P002/enroll_02.jpg,yes,false
+P002,Right,enroll,P002/enroll_03.jpg,yes,false
+P002,Right,validation,P002/validation_01.jpg,yes,false
+P002,Right,test,P002/test_01.jpg,yes,false
+P002,Right,test,P002/test_02.jpg,yes,false
